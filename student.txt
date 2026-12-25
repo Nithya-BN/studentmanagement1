@@ -1,0 +1,5 @@
+student management system
+
+student name-B N nithya
+USN -4GW25CS015
+Dept-CSE
